@@ -1,0 +1,9 @@
+server:
+  port: 8080
+  mode: debug
+database:
+  driver: sqlite
+  dsn: data.db
+log:
+  level: debug
+  format: console

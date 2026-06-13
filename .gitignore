@@ -1,0 +1,22 @@
+# Environment config
+config.yaml
+# Database
+*.db
+*.db-shm
+*.db-wal
+# IDE
+.idea/
+.vscode/
+# Local AI tooling
+.opencode/
+# Local spec/dev tooling (not part of the shipped project)
+openspec/
+# Build output
+shop-manager
+shop-manager.exe
+# Dependencies
+vendor/
+# Air temp
+tmp/
+# Swagger generated
+docs/
